@@ -1,0 +1,1 @@
+This is the processing of a highly advanced gaming laptop brought to you by the mind of xyvora this project includes an operating system, an optimization menu, a browser made just for gaming and we even included cloud gaming features
